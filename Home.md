@@ -5,8 +5,8 @@ Welcome to the **PyTools** _wiki_!
 
 
 ### Pages
-  * [Installation]() `python3 start.py tools`
-  * [Tools]()
+  * [Installation](https://github.com/MatrixTM/PyTools/wiki/Installation) `python3 start.py tools`
+  * [Tools](https://github.com/MatrixTM/PyTools/wiki/Tools)
   * [Methods and documents]()
 
 ## Issues ? 
