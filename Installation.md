@@ -16,7 +16,7 @@ pip install icmplib>=2.1.1
 pip install git+https://github.com/MHProDev/PyRoxy.git
 pip install yarl~=1.7.2
 ```
-# constact us
+# Issues ?
 
 * [Discord](https://discord.gg/ah7bfjSnhk)
 * [Issues Page](https://github.com/MatrixTM/PyTools/issues)
