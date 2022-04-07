@@ -1,5 +1,5 @@
-## cfxFinder => Parameters
-* Usage:
+## cfxFinder
+* Usage [Parameters]:
    > python start.py cfx <1=url(cfx.re/join/example)> 
   - 1: Method (type of attack)
   - 2: Target URL or IP Address
