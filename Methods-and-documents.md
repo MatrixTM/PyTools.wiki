@@ -21,8 +21,8 @@ python main.py CFX 64l5k4
 # TCP
 python main.py PING 8.8.8.8:80
 
-# TCP
-python main.py PING https://google.com
 # HTTP
 python main.py PING https://google.com
+# HTTP with port
+python main.py PING https://google.com:443
 ```
