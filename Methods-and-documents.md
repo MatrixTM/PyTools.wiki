@@ -7,7 +7,7 @@
 * Example:
 ```shell script
 # Running tools and Write the text below, 
-python start.py cfx cfx.re/join/example
+python start.py cfx cfx.re/join/code
 ```
 
 
