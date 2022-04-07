@@ -29,3 +29,15 @@ Console=> PING HTTP https://google.com:443
 # ICMP
 Console=> PING ICMP 8.8.8.8
 ```
+
+## SSH
+* Usage [Parameters]:
+  > Console=> SSH <1=Ip:Port> <2=Username>
+  - 1: Server Ip And Port
+  - 2: Username
+
+* Example:
+```shell script
+# Running tools and Write the text below, 
+Console=> SSH 163.198.197.135:22 root
+```
