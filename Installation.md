@@ -7,14 +7,13 @@ pip install -r requirements.txt
 
 # Manual installation 
 ```shell script
-pip install cfscrape<=2.1.1
-pip install certifi<=2021.10.8
-pip install requests==2.27.1
-pip install impacket>=0.9.24
-pip install psutil>=5.9.0
-pip install icmplib>=2.1.1
-pip install git+https://github.com/MHProDev/PyRoxy.git
+pip install pystyle==1.1
+pip install aioconsole~=0.4.1
+pip install aioping~=0.3.1
+pip install aiohttp~=3.8.1
+pip install asyncoro~=4.5.6
 pip install yarl~=1.7.2
+pip install aiocfscrape~=1.0.0
 ```
 # Issues ?
 
