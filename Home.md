@@ -12,6 +12,3 @@ Welcome to the **PyTools** _wiki_!
 ## Issues ? 
  * [Discord](https://discord.gg/ah7bfjSnhk)
  * [Issues Page](https://github.com/MatrixTM/PyTools/issues)
-## Thanks to
- * [MHProDev](https://github.com/MHProDev)
- * [SudoLite](https://github.com/SudoLite)
