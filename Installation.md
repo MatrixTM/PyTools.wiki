@@ -20,4 +20,4 @@ pip install aiocfscrape~=1.0.0
 * [Discord](https://discord.gg/ah7bfjSnhk)
 * [Issues Page](https://github.com/MatrixTM/PyTools/issues)
 
-**Check:** _[Usage of script](https://github.com/MHProDev/MHDDoS/wiki/Usage-of-script)_
+
