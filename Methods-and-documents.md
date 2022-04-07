@@ -1,8 +1,28 @@
-# ⚙️Working with Methods
+# Working with Methods
 
+## Parameters
+* ⚙️CFX FINDER:
+  - 1: Method (Cfx information)
+  - 2: Target  (IP Address)
+  - 5: local (show Location)
+  - 6: owner (show owner name)
+<pre>
 
-  * 📌 cfxFinder | for example : `cfx 12345`
-  * 🌟  Pinge     | for example : ping `http` or `url`   |   tcp `ip` or `port `
- ## Issues ? 
- * [Discord](https://discord.gg/ah7bfjSnhk)
- * [Issues Page](https://github.com/MatrixTM/PyTools/issues)
+╔═══[root@PyTools]
+╚══════> cfx 12345
+Information received 
+Address: 
+Clients: 
+Locale: 
+svMaxclients: 
+ownerName: 
+}
+</pre>
+##
+
+* ⚙️pinger:
+  - 1: Method (ping & tcp)
+  - 2: Target  (IP Address)
+  - 5: local (show Location)
+  - 6: Host  (show host name)
+  - 7: tcp  (show tcp port)
