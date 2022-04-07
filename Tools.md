@@ -1,10 +1,10 @@
 ---
 # Tools List
 
-| Name  | About                                                   |
-|-------|---------------------------------------------------------|
-| cfxFinder  | Find information from server.                      |
-| PINGER     | Pinger TCP & HTTP & ICMP                           |
+| Name  | About                                                                                                                            |
+|-------|----------------------------------------------------------------------------------------------------------------------------------|
+| [cfxFinder](https://github.com/MatrixTM/PyTools/wiki/Methods-and-documents#cfxfinder)  | Find information from server.                   |
+| [Pinger](https://github.com/MatrixTM/PyTools/wiki/Methods-and-documents#pinger)        | Pinger TCP & HTTP & ICMP                        |
 ---
 ## Issues ? 
  * [Discord](https://discord.gg/ah7bfjSnhk)
