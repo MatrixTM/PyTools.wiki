@@ -1,6 +1,6 @@
 ## Parameters
 * cfxFinder:
-   > python3 start.py <1=method (cfx)> <2=url(cfx.re/join/example)> 
+   > python start.py cfx <1=url(cfx.re/join/example)> 
   - 1: Method (type of attack)
   - 2: Target URL or IP Address
 
