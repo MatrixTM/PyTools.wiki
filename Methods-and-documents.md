@@ -1,7 +1,7 @@
 ## cfxFinder
 * Usage [Parameters]:
-   > python start.py cfx <1=url(cfx.re/join/example)> 
-  - 1: Target URL or IP Address
+   > python start.py cfx <1=url(cfx)> 
+  - 1: Target cfx cfx.re/join/64l4k4
 
 * Example:
 ```shell script
