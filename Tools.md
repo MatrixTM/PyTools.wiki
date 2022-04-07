@@ -4,7 +4,7 @@
 | Name  | About                                                   |
 |-------|---------------------------------------------------------|
 | cfxFinder  | Find information from server.                      |
-| PINGER     | to find TCP & HTTP ....                            |
+| PINGER     | Pinger TCP & HTTP ....                            |
 ---
 ## Issues ? 
  * [Discord](https://discord.gg/ah7bfjSnhk)
