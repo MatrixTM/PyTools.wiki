@@ -19,13 +19,13 @@ python main.py CFX 64l5k4
 ```shell script
 # Running tools and Write the text below, 
 # TCP
-python main.py PING 8.8.8.8:80
+python main.py PING TCP 8.8.8.8:80
 
 # HTTP
-python main.py PING https://google.com
+python main.py PING HTTP https://google.com
 # HTTP with port
-python main.py PING https://google.com:443
+python main.py PING HTTP https://google.com:443
 
 # ICMP
-python main.py PING 8.8.8.8
+python main.py PING ICMP 8.8.8.8
 ```
