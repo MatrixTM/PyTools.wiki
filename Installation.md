@@ -7,14 +7,16 @@ pip install -r requirements.txt
 
 # Manual installation 
 ```shell script
-pip install pystyle==1.1
-pip install aioconsole~=0.4.1
-pip install aioping~=0.3.1
-pip install aiohttp~=3.8.1
-pip install asyncoro~=4.5.6
-pip install yarl~=1.7.2
-pip install aiocfscrape~=1.0.0
+python3 -m pip install pystyle==1.1
+python3 -m pip install aioconsole~=0.4.1
+python3 -m pip install aioping~=0.3.1
+python3 -m pip install aiohttp~=3.8.1
+python3 -m pip install asyncoro~=4.5.6
+python3 -m pip install yarl~=1.7.2
+python3 -m pip install aiocfscrape~=1.0.0
 ```
+**Check:** _[Usage of script](https://github.com/MatrixTM/PyTools/wiki/Methods-and-documents-(Usage))_
+
 # Issues ?
 
 * [Discord](https://discord.gg/ah7bfjSnhk)
