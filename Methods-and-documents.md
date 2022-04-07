@@ -1,20 +1,19 @@
-# Working with Methods
-
 ## Parameters
-* 📌CFX FINDER:
-  - 1: Method (Cfx information)
-  - 2: Target  (IP Address)
-  - 5: local (show Location)
-  - 6: owner (show owner name)
+* cfxFinder:
+   > python3 start.py <1=method (cfx)> <2=url(cfx.re/join/example)> 
+  - 1: Method (type of attack)
+  - 2: Target URL or IP Address
 
-##
 
-* 🌟pinger:
-  - 1: Method (ping & tcp)
-  - 2: Target  (IP Address)
-  - 5: local (show Location)
-  - 6: Host  (show host name)
-  - 7: tcp  (show tcp port)
+* Pinger:
+  > python3 start.py <1=method (ping)> <2=HTTP or URL> 
+  - 1: Method (type of attack)
+  - 2: Target URL or HTTP Address
+
+* Pinger:
+  > python3 start.py <1=method (TCP)> <2=IP or PORT> 
+  - 1: Method (type of attack)
+  - 2: Target IP or PORT
 
 ## Examples
 * cfx  (cfx finder):
@@ -29,6 +28,10 @@ python start.py cfx cfx.re/join/example
 ```shell script
 # Running tools and Write the text below, 
 python start.py ping https://example.com or url 
-python start.py tcp ip or port
 
 ```
+##
+* pinger  (show infromation):
+```shell script
+# Running tools and Write the text below, 
+python start.py tcp ip or port
